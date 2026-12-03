@@ -18,4 +18,4 @@ Recently, I built Nilvera's mobile app from the first commit to the App Store an
 
 ### Find Me Online
 
-[LinkedIn](https://www.linkedin.com/in/ahmetberktas/) · [Instagram](https://www.instagram.com/ahmeetberktas/) · [Download my CV](https://drive.google.com/file/d/1mYEh5B0MFD_ZDwPVQw3cAH1p6Hh22o4m/view?usp=sharing)
+[LinkedIn](https://www.linkedin.com/in/ahmetberktas/) · [Instagram](https://www.instagram.com/ahmeetberktas/) · [Download my CV](https://drive.google.com/file/d/19uarE4pfLxKM1BN_QEKe-7p8jJA5gAn2/view?usp=sharing)
