@@ -3,7 +3,7 @@
 **Frontend & Mobile Developer** at Nilvera Yazılım · Kayseri, Türkiye
 
 I build web and mobile apps with React, React Native and Vue.
-Recently, I built Nilvera's mobile app on my own, from the first commit to the App Store and Google Play.
+Recently, I built Nilvera's mobile app from the first commit to the App Store and Google Play.
 
 - 📱 Working on: web portals and the mobile app at Nilvera
 - 🌱 Learning: backend development, on my way to full-stack
